@@ -2,7 +2,7 @@
   "name": "lindi",
   "displayName": "Lindi",
   "version": "1.0.0",
-  "description": "Work on your Lindi designs from Claude: read screens, draw new ones, edit layers, build Slides decks and turn designs into code.",
+  "description": "Design app screens and slide decks with Claude, then turn your screens into code. Free during early access.",
   "author": { "name": "Lindi L.L.C", "url": "https://lindi.design" },
   "homepage": "https://lindi.design/agents",
   "repository": "https://github.com/Ewwwolution-L-L-C/lindi-plugin",
@@ -11,5 +11,5 @@
   "privacyPolicyUrl": "https://lindi.design/privacy-policy",
   "termsOfServiceUrl": "https://lindi.design/terms",
   "license": "MIT",
-  "keywords": ["design", "ui", "screens", "slides", "handoff"]
+  "keywords": ["design", "ui", "ux", "app design", "mockups", "prototyping", "design to code", "slides", "presentations"]
 }
