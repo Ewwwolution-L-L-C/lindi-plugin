@@ -1,29 +1,39 @@
 # Lindi
 
-Work on your [Lindi](https://lindi.design) designs from Claude. Lindi is a design tool for app screens and Slides decks. This plugin connects Claude to your Lindi files and teaches it how to work in them well.
+**Design app screens and slide decks with Claude, then turn your screens into code.**
 
-## What you can ask
+Lindi is a design canvas for people who build apps. Tell Claude what you want, watch it appear on the canvas, and change anything by hand. Work alone or with your whole team in the same file.
 
-- "List the screens in my Checkout file and describe the first one."
-- "Make the sign-in button blue and change its label to Log in."
-- "Draw a settings screen that matches the rest of this file."
-- "Build this Lindi screen in my app."
-- "Make a five-slide deck in our theme about the launch."
+![Claude editing an app screen on the Lindi canvas](images/ask-claude.png)
 
-## Connect
+## What you can make
 
-Add the plugin, then connect **Lindi** under its connectors. Lindi opens in your browser: sign in and click **Allow**. There is no token to copy. You need a Lindi account on the Professional plan, or a Full or Builder seat in an organization on that plan. Professional is free during early access.
+- **New screens.** "Draw a settings screen that matches the rest of this file."
+- **Quick changes.** "Make the sign-in button blue and change its label to Log in."
+- **Better designs.** "Check the checkout screen for design problems and fix them."
+- **Working code.** "Build this Lindi screen in my app."
+- **Slide decks.** "Make a five-slide deck in our theme about the launch."
 
-## What it contains
+![A whole app, screen by screen, on one Lindi canvas](images/every-screen.png)
 
-- A connector to Lindi at `https://lindi.design/api/mcp`.
-- Three skills: `design-in-lindi`, `build-from-lindi` and `lindi-slides`. They are plain text instructions.
+## Why Lindi
 
-It runs no code on your computer and has no scripts or hooks.
+- **You see it happen.** Claude works on the same canvas as you. Every change is one step to undo.
+- **It matches your design.** Claude uses the colors, text styles and components already in your file.
+- **It ends in code.** Claude reads the real design, not a screenshot of it, so what it builds looks like what you drew.
 
-## Your data
+## Get started
 
-Claude acts as you. It sees only the Lindi files you can open and changes only what you may edit, and each change is one undo step. What you ask for is sent to Lindi at lindi.design. The plugin sends data nowhere else and stores nothing itself.
+1. [Make a Lindi account](https://lindi.design/sign-up) and create a file.
+2. Add this plugin and connect **Lindi** under its connectors.
+3. Sign in and click **Allow**. There is no token to copy.
+4. Ask Claude: "Show me my Lindi files."
+
+You need the Professional plan, or a Full or Builder seat in an organization on that plan. **Professional is free during early access.**
+
+## Your designs stay yours
+
+Claude sees only the Lindi files you can open and changes only what you may edit. What you ask for is sent to Lindi at lindi.design, and nowhere else. The plugin runs no code on your computer and stores nothing itself.
 
 To disconnect, remove Lindi from your connectors in Claude, or open Settings, then Integrations in Lindi. See Lindi's [privacy policy](https://lindi.design/privacy-policy) and [terms](https://lindi.design/terms).
 
