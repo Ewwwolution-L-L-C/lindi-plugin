@@ -7,7 +7,7 @@ description: Make or edit a presentation in a Lindi Slides file. Use when someon
 
 ## Start
 
-1. Find the deck with `find_files` or `get_open_files`. These tools edit a Slides file that already exists. If there is none, ask the person to create one in Lindi and share its link.
+1. Find the deck with `find_files` or `get_open_files`. These tools edit a Slides file that already exists. If there is none, ask the person to create one in Lindi and share it.
 2. Call `read_deck` before any change, so you know its slides, layouts and theme.
 3. If the person wants a theme, such as their organization's look, call `get_slides_themes` and ask which one when several fit. Apply it with `set_slides_theme` before designing. `apply_slide_theme` only recolours a deck in one of Lindi's built-in styles.
 
