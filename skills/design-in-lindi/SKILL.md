@@ -1,6 +1,6 @@
 ---
 name: design-in-lindi
-description: Read, draw or change screens in a Lindi design file. Use when someone mentions Lindi, shares a lindi.design link, or asks to design, review, restyle or fix an app screen, layer, component or variable on their Lindi canvas.
+description: Read, draw or change screens in a Lindi design file. Use when someone mentions Lindi, shares a Lindi file, or asks to design, review, restyle or fix an app screen, layer, component or variable on their Lindi canvas.
 ---
 
 # Design in Lindi
@@ -9,7 +9,7 @@ Lindi is a design tool for app screens and Slides decks. The Lindi tools act as 
 
 ## Find the file
 
-1. With a file name, call `find_files`. With a Lindi link, try the id in the address as the `documentId`. With neither, call `get_open_files` for the files open in Lindi now, and `get_selection` for what the person means by "this".
+1. With a file name, call `find_files`. If the person shared a Lindi file, try the id in what they shared as the `documentId`. With neither, call `get_open_files` for the files open in Lindi now, and `get_selection` for what the person means by "this".
 2. If several files match, list them and ask which one.
 3. Call `list_screens` for the screens in the file, and `get_screen` to read one.
 
