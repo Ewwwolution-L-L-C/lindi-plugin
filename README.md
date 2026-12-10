@@ -4,8 +4,6 @@
 
 Lindi is a design canvas for people who build apps. Tell Claude what you want, watch it appear on the canvas, and change anything by hand. Work alone or with your whole team in the same file.
 
-![Claude editing an app screen on the Lindi canvas](images/ask-claude.png)
-
 ## What you can make
 
 - **New screens.** "Draw a settings screen that matches the rest of this file."
@@ -13,8 +11,6 @@ Lindi is a design canvas for people who build apps. Tell Claude what you want, w
 - **Better designs.** "Check the checkout screen for design problems and fix them."
 - **Working code.** "Build this Lindi screen in my app."
 - **Slide decks.** "Make a five-slide deck in our theme about the launch."
-
-![A whole app, screen by screen, on one Lindi canvas](images/every-screen.png)
 
 ## Why Lindi
 
