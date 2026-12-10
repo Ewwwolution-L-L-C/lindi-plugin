@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "lindi": {
+      "type": "http",
+      "url": "https://lindi.design/api/mcp"
+    }
+  }
+}
