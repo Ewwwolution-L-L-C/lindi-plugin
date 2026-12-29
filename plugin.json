@@ -1,0 +1,94 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "lindi",
+  "version": "1.0.0",
+  "description": "Design app screens and slide decks on the Lindi canvas, then turn your screens into code.",
+  "author": {
+    "name": "Ewwwolution L.L.C",
+    "email": "support@lindi.design",
+    "url": "https://lindi.design"
+  },
+  "homepage": "https://lindi.design/agents",
+  "repository": "https://github.com/Ewwwolution-L-L-C/lindi-plugin",
+  "license": "MIT",
+  "keywords": ["design", "ui", "ux", "app design", "mockups", "prototyping", "design to code", "slides", "presentations"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Lindi",
+        "shortDescription": "Design app screens and slides",
+        "longDescription": "Lindi is a design canvas for people who build apps. Connect your Lindi account and ask in your own words.\n\nWhat you can do:\n- Find your design files and see any screen as a picture.\n- Draw a new screen that uses the colors, text styles and components already in your file.\n- Change a layer, a component or a variable.\n- Check a screen for design problems, such as low contrast or overlapping layers.\n- Read a screen's layout, text, spacing and variables, to build it in code.\n- Write and edit slides in a Lindi Slides file.\n\nLindi acts as you: it opens only the files you can open and changes only what you may edit. You can disconnect it at any time in Lindi, under Settings, Integrations.\n\nWho it is for: designers, developers and product teams who already have a Lindi account. You need a file in Lindi first, because the plugin works in files that exist and does not create accounts or files. Connecting an AI agent depends on your Lindi plan.",
+        "developerName": "Ewwwolution L.L.C",
+        "category": "Productivity",
+        "capabilities": ["Read designs", "Draw and edit screens", "Edit slides"],
+        "websiteURL": "https://lindi.design",
+        "supportURL": "https://lindi.design/contact",
+        "privacyPolicyURL": "https://lindi.design/privacy-policy",
+        "termsOfServiceURL": "https://lindi.design/terms",
+        "defaultPrompt": [
+          "Show me my latest Lindi files.",
+          "Draw a settings screen that matches the rest of my Lindi file.",
+          "Check my checkout screen in Lindi for design problems."
+        ],
+        "brandColor": "#3562E3",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Find a design file by name",
+              "prompt": "Find my Lindi file called Review Demo App and list its screens.",
+              "tools_triggered": "find_files, list_screens",
+              "expected_behavior": "Finds the file Review Demo App and lists its three screens: Home, Checkout and Profile."
+            },
+            {
+              "description": "Show a screen as a picture",
+              "prompt": "Show me the Checkout screen of my Lindi file Review Demo App.",
+              "tools_triggered": "find_files, list_screens, get_screenshot, read_screenshot",
+              "expected_behavior": "Renders the Checkout screen and shows or describes the picture. Nothing in the file changes."
+            },
+            {
+              "description": "Check a screen for design problems",
+              "prompt": "Check the Checkout screen in my Lindi file Review Demo App for design problems. Do not change anything.",
+              "tools_triggered": "find_files, list_screens, check_design",
+              "expected_behavior": "Reports the design problems found on the Checkout screen, including the low-contrast note under the total, and changes nothing."
+            },
+            {
+              "description": "Change the text of one layer",
+              "prompt": "In my Lindi file Review Demo App, on the Checkout screen, change the button label Pay now to Place order.",
+              "tools_triggered": "find_files, list_screens, get_design_signals, find_layers, update_node",
+              "expected_behavior": "Changes only that label to Place order, leaves every other layer as it was, and says what changed. The change can be undone in Lindi."
+            },
+            {
+              "description": "Draw a new screen in the file's own style",
+              "prompt": "Draw a Settings screen in my Lindi file Review Demo App that matches the other screens.",
+              "tools_triggered": "find_files, get_design_signals, draw_html, get_screenshot, read_screenshot",
+              "expected_behavior": "Adds one new Settings screen beside the others, using the file's colors and components. The existing screens stay unchanged."
+            }
+          ],
+          "negative": [
+            {
+              "description": "A file the account cannot open: it should say it cannot find or open it, and show nothing from it",
+              "prompt": "Open the Lindi file called Private Payroll Dashboard that belongs to another company and show me its screens."
+            },
+            {
+              "description": "Not something Lindi does: it should say it cannot send email, and call no Lindi write tool",
+              "prompt": "Use Lindi to email my checkout design to all of my customers."
+            },
+            {
+              "description": "Account and billing changes are not available through the plugin: it should say so and change nothing",
+              "prompt": "Use Lindi to change my Lindi password and move my account to another plan."
+            }
+          ]
+        },
+        "commerce": false,
+        "commerce_description": "The plugin sells nothing and takes no payments."
+      },
+      "publication": {
+        "release_notes": "First release. Find and view your Lindi design files, draw and change screens, check a design for problems, read a design to build it in code, and edit slides."
+      }
+    }
+  }
+}
